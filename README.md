@@ -6,7 +6,7 @@ your files, enter a name, and download the updated activities individually or
 together as a ZIP.
 
 **For educational use only.** Use this tool with activities you own or have
-permission to edit. Follow your instructor's submQission and attribution rules.
+permission to edit. Follow your instructor's submission and attribution rules.
 
 ## Try it
 
