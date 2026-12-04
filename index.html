@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; worker-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Packet Tracer Batch Rename</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js?v=3"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="intro">
+      <h1>Packet Tracer<br><span>Batch Rename</span></h1>
+      <p>Set the same user name across multiple Packet Tracer activities while preserving their saved progress.</p>
+    </header>
+    <div class="workspace">
+      <section class="panel" aria-labelledby="setup-title">
+        <h2 id="setup-title">Prepare a batch</h2>
+        <label class="field-label" for="user-name">New user name</label>
+        <input id="user-name" type="text" placeholder="Guest" maxlength="120" autocomplete="off" spellcheck="false">
+        <div class="drop" id="drop-zone">
+          <div class="file-mark" aria-hidden="true">.PKA</div>
+          <p>Drag activity files here</p>
+          <label class="choose" for="files">Choose files
+            <input id="files" type="file" accept=".pka" multiple>
+          </label>
+          <small>Up to 20 files, 16 MB each, 64 MB total</small>
+        </div>
+        <p id="file-notice" class="notice" role="status" hidden></p>
+        <div class="actions">
+          <button type="button" class="primary" id="generate" disabled>Generate activities</button>
+          <button type="button" class="quiet" id="cancel" hidden>Cancel</button>
+        </div>
+        <p class="privacy"><span aria-hidden="true"></span> Files stay in your browser</p>
+      </section>
+      <section class="panel queue-panel" aria-labelledby="queue-title">
+        <div class="queue-header">
+          <div><h2 id="queue-title">Activity files</h2><p id="count">0 files selected</p></div>
+          <button type="button" class="quiet" id="clear" hidden>Clear all</button>
+        </div>
+        <div id="empty" class="empty">
+          <strong>No files selected</strong>
+          <p>Added activities and their downloads will appear here.</p>
+        </div>
+        <ul id="queue" class="queue" aria-label="Added activity files"></ul>
+        <div id="result" class="result" hidden>
+          <p id="status" role="status"></p>
+          <a id="zip" class="secondary" hidden>Download ZIP</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
